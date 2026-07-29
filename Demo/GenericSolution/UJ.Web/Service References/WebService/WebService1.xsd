@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost:1069/WebService.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" />
+  <xs:element name="UserLogList">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLogListResult" nillable="true" type="q1:ArrayOfUserLogObject" />
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="valid" nillable="true" type="q2:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogGetSingleByID">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="userLogObject" nillable="true" type="q3:UserLogObject" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogGetSingleByIDResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLogGetSingleByIDResult" nillable="true" type="q4:UserLogObject" />
+        <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="valid" nillable="true" type="q5:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogGetListeByName">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="userLogObject" nillable="true" type="q6:UserLogObject" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogGetListeByNameResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLogGetListeByNameResult" nillable="true" type="q7:ArrayOfUserLogObject" />
+        <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="valid" nillable="true" type="q8:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogGetListeByUserLogin">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="userLoginObject" nillable="true" type="q9:UserLoginObject" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogGetListeByUserLoginResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLogGetListeByUserLoginResult" nillable="true" type="q10:ArrayOfUserLogObject" />
+        <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="valid" nillable="true" type="q11:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogDeleteByID">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q12="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="userLogObject" nillable="true" type="q12:UserLogObject" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogDeleteByIDResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLogDeleteByIDResult" nillable="true" type="q13:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogDeleteByUserLogin">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="userLoginObject" nillable="true" type="q14:UserLoginObject" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogDeleteByUserLoginResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q15="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLogDeleteByUserLoginResult" nillable="true" type="q15:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogCreate">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="userLogObject" nillable="true" type="q16:UserLogObject" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogCreateResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q17="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLogCreateResult" nillable="true" type="q17:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogininList">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLogininListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLogininListResult" nillable="true" type="q18:ArrayOfUserLoginObject" />
+        <xs:element xmlns:q19="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="valid" nillable="true" type="q19:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLoginGetSingleByID">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="userLoginObject" nillable="true" type="q20:UserLoginObject" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLoginGetSingleByIDResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q21="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLoginGetSingleByIDResult" nillable="true" type="q21:ArrayOfUserLoginObject" />
+        <xs:element xmlns:q22="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="valid" nillable="true" type="q22:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLoginGetListeByName">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q23="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="userLoginObject" nillable="true" type="q23:UserLoginObject" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLoginGetListeByNameResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q24="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLoginGetListeByNameResult" nillable="true" type="q24:ArrayOfUserLoginObject" />
+        <xs:element xmlns:q25="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="valid" nillable="true" type="q25:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLoginDeleteByID">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q26="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="userLoginObject" nillable="true" type="q26:UserLoginObject" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLoginDeleteByIDResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q27="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLoginDeleteByIDResult" nillable="true" type="q27:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLoginCreate">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q28="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="NewUser" nillable="true" type="q28:UserLoginObject" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLoginCreateResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q29="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLoginCreateResult" nillable="true" type="q29:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLoginUpdate">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q30="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="ExistingUser" nillable="true" type="q30:UserLoginObject" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UserLoginUpdateResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q31="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" minOccurs="0" name="UserLoginUpdateResult" nillable="true" type="q31:Validator" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

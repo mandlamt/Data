@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="WebService" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:1069/WebService.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:1069/WebService.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:1069/WebService.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/UJ.BusinessLogic" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IWebService_UserLogList_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogList" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogGetSingleByID_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogGetSingleByID" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogGetSingleByID_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogGetSingleByIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogGetListeByName_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogGetListeByName" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogGetListeByName_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogGetListeByNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogGetListeByUserLogin_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogGetListeByUserLogin" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogGetListeByUserLogin_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogGetListeByUserLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogDeleteByID_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogDeleteByID" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogDeleteByID_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogDeleteByIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogDeleteByUserLogin_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogDeleteByUserLogin" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogDeleteByUserLogin_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogDeleteByUserLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogCreate_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogCreate" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogCreate_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogCreateResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogininList_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogininList" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLogininList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLogininListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLoginGetSingleByID_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLoginGetSingleByID" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLoginGetSingleByID_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLoginGetSingleByIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLoginGetListeByName_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLoginGetListeByName" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLoginGetListeByName_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLoginGetListeByNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLoginDeleteByID_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLoginDeleteByID" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLoginDeleteByID_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLoginDeleteByIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLoginCreate_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLoginCreate" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLoginCreate_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLoginCreateResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLoginUpdate_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserLoginUpdate" />
+  </wsdl:message>
+  <wsdl:message name="IWebService_UserLoginUpdate_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserLoginUpdateResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IWebService">
+    <wsdl:operation name="UserLogList">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLogList" message="tns:IWebService_UserLogList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLogListResponse" message="tns:IWebService_UserLogList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLogGetSingleByID">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLogGetSingleByID" message="tns:IWebService_UserLogGetSingleByID_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLogGetSingleByIDResponse" message="tns:IWebService_UserLogGetSingleByID_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLogGetListeByName">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLogGetListeByName" message="tns:IWebService_UserLogGetListeByName_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLogGetListeByNameResponse" message="tns:IWebService_UserLogGetListeByName_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLogGetListeByUserLogin">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLogGetListeByUserLogin" message="tns:IWebService_UserLogGetListeByUserLogin_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLogGetListeByUserLoginResponse" message="tns:IWebService_UserLogGetListeByUserLogin_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLogDeleteByID">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLogDeleteByID" message="tns:IWebService_UserLogDeleteByID_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLogDeleteByIDResponse" message="tns:IWebService_UserLogDeleteByID_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLogDeleteByUserLogin">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLogDeleteByUserLogin" message="tns:IWebService_UserLogDeleteByUserLogin_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLogDeleteByUserLoginResponse" message="tns:IWebService_UserLogDeleteByUserLogin_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLogCreate">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLogCreate" message="tns:IWebService_UserLogCreate_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLogCreateResponse" message="tns:IWebService_UserLogCreate_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLogininList">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLogininList" message="tns:IWebService_UserLogininList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLogininListResponse" message="tns:IWebService_UserLogininList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLoginGetSingleByID">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLoginGetSingleByID" message="tns:IWebService_UserLoginGetSingleByID_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLoginGetSingleByIDResponse" message="tns:IWebService_UserLoginGetSingleByID_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLoginGetListeByName">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLoginGetListeByName" message="tns:IWebService_UserLoginGetListeByName_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLoginGetListeByNameResponse" message="tns:IWebService_UserLoginGetListeByName_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLoginDeleteByID">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLoginDeleteByID" message="tns:IWebService_UserLoginDeleteByID_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLoginDeleteByIDResponse" message="tns:IWebService_UserLoginDeleteByID_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLoginCreate">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLoginCreate" message="tns:IWebService_UserLoginCreate_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLoginCreateResponse" message="tns:IWebService_UserLoginCreate_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserLoginUpdate">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWebService/UserLoginUpdate" message="tns:IWebService_UserLoginUpdate_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWebService/UserLoginUpdateResponse" message="tns:IWebService_UserLoginUpdate_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IWebService" type="tns:IWebService">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="UserLogList">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLogList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLogGetSingleByID">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLogGetSingleByID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLogGetListeByName">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLogGetListeByName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLogGetListeByUserLogin">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLogGetListeByUserLogin" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLogDeleteByID">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLogDeleteByID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLogDeleteByUserLogin">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLogDeleteByUserLogin" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLogCreate">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLogCreate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLogininList">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLogininList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLoginGetSingleByID">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLoginGetSingleByID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLoginGetListeByName">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLoginGetListeByName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLoginDeleteByID">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLoginDeleteByID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLoginCreate">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLoginCreate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserLoginUpdate">
+      <soap:operation soapAction="http://tempuri.org/IWebService/UserLoginUpdate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WebService">
+    <wsdl:port name="BasicHttpBinding_IWebService" binding="tns:BasicHttpBinding_IWebService">
+      <soap:address location="http://localhost:1069/WebService.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

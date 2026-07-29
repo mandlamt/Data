@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="091a40ac-9452-486a-8706-78776fca40d4" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:1069/WebService.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="WebService.xsd" MetadataType="Schema" ID="5fe8554d-3bc7-435a-af19-26305ad88afc" SourceId="1" SourceUrl="http://localhost:1069/WebService.svc?xsd=xsd1" />
+    <MetadataFile FileName="WebService.wsdl" MetadataType="Wsdl" ID="4104caa7-49ca-49b9-a6a1-2d09966085ba" SourceId="1" SourceUrl="http://localhost:1069/WebService.svc?wsdl" />
+    <MetadataFile FileName="WebService1.xsd" MetadataType="Schema" ID="08438ded-df18-4574-8a53-9af1a2c26f6b" SourceId="1" SourceUrl="http://localhost:1069/WebService.svc?xsd=xsd0" />
+    <MetadataFile FileName="WebService3.xsd" MetadataType="Schema" ID="53440625-07e3-4255-a921-af689ec5d0ab" SourceId="1" SourceUrl="http://localhost:1069/WebService.svc?xsd=xsd2" />
+    <MetadataFile FileName="WebService.disco" MetadataType="Disco" ID="a49b2f90-f430-4d53-a94a-3e1e8db7254b" SourceId="1" SourceUrl="http://localhost:1069/WebService.svc?disco" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>
