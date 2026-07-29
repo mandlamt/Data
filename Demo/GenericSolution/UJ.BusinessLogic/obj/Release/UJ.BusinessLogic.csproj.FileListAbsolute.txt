@@ -1,0 +1,9 @@
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.BusinessLogic\obj\Release\UJ.BusinessLogic.csprojResolveAssemblyReference.cache
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.BusinessLogic\bin\Release\UJ.BusinessLogic.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.BusinessLogic\bin\Release\UJ.BusinessLogic.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.BusinessLogic\bin\Release\EntityFramework.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.BusinessLogic\bin\Release\UJ.MSDataService.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.BusinessLogic\bin\Release\EntityFramework.xml
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.BusinessLogic\bin\Release\UJ.MSDataService.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.BusinessLogic\obj\Release\UJ.BusinessLogic.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.BusinessLogic\obj\Release\UJ.BusinessLogic.pdb

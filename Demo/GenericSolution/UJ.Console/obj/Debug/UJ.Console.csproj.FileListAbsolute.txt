@@ -1,0 +1,10 @@
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Console\bin\Debug\UJ.Console.exe.config
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Console\bin\Debug\UJ.Console.exe
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Console\bin\Debug\UJ.Console.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Console\obj\Debug\UJ.Console.exe
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Console\obj\Debug\UJ.Console.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Console\bin\Debug\UJ.MSDataService.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Console\bin\Debug\EntityFramework.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Console\bin\Debug\UJ.MSDataService.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Console\bin\Debug\EntityFramework.xml
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Console\obj\Debug\UJ.Console.csprojResolveAssemblyReference.cache

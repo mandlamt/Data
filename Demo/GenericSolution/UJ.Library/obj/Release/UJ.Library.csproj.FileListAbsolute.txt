@@ -1,0 +1,4 @@
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Library\bin\Release\UJ.Library.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Library\bin\Release\UJ.Library.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Library\obj\Release\UJ.Library.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.Library\obj\Release\UJ.Library.pdb

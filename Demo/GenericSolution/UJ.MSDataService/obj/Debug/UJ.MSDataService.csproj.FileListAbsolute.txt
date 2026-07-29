@@ -1,0 +1,7 @@
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.MSDataService\bin\Debug\UJ.MSDataService.dll.config
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.MSDataService\bin\Debug\UJ.MSDataService.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.MSDataService\bin\Debug\UJ.MSDataService.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.MSDataService\bin\Debug\EntityFramework.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.MSDataService\bin\Debug\EntityFramework.xml
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.MSDataService\obj\Debug\UJ.MSDataService.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.MSDataService\obj\Debug\UJ.MSDataService.pdb

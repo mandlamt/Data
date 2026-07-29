@@ -1,0 +1,5 @@
+c:\users\tmsitshana\documents\visual studio 2012\Projects\GenericLibrary\GenericLibrary\bin\Debug\GenericLibrary.dll
+c:\users\tmsitshana\documents\visual studio 2012\Projects\GenericLibrary\GenericLibrary\bin\Debug\GenericLibrary.pdb
+c:\users\tmsitshana\documents\visual studio 2012\Projects\GenericLibrary\GenericLibrary\obj\Debug\GenericLibrary.csprojResolveAssemblyReference.cache
+c:\users\tmsitshana\documents\visual studio 2012\Projects\GenericLibrary\GenericLibrary\obj\Debug\GenericLibrary.dll
+c:\users\tmsitshana\documents\visual studio 2012\Projects\GenericLibrary\GenericLibrary\obj\Debug\GenericLibrary.pdb

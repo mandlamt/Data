@@ -1,0 +1,12 @@
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\bin\Debug\UnitTest.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\bin\Debug\UnitTest.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\obj\Debug\UnitTest.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\obj\Debug\UnitTest.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\obj\Debug\UnitTest.csprojResolveAssemblyReference.cache
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\bin\Debug\UnitTest.dll.config
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\bin\Debug\UJ.BusinessLogic.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\bin\Debug\UJ.MSDataService.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\bin\Debug\EntityFramework.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\bin\Debug\UJ.BusinessLogic.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\bin\Debug\UJ.MSDataService.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\bin\Debug\EntityFramework.xml

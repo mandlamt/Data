@@ -1,0 +1,11 @@
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.WebService\bin\UJ.WebService.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.WebService\bin\UJ.WebService.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.WebService\obj\Debug\UJ.WebService.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.WebService\obj\Debug\UJ.WebService.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.WebService\bin\UJ.BusinessLogic.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.WebService\bin\UJ.MSDataService.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.WebService\bin\EntityFramework.xml
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.WebService\bin\EntityFramework.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.WebService\bin\UJ.BusinessLogic.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.WebService\bin\UJ.MSDataService.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.WebService\obj\Debug\UJ.WebService.csprojResolveAssemblyReference.cache

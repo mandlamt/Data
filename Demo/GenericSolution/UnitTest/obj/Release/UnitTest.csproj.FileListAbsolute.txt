@@ -1,0 +1,5 @@
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\bin\Release\UnitTest.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\bin\Release\UnitTest.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\obj\Release\UnitTest.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\obj\Release\UnitTest.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UnitTest\obj\Release\UnitTest.csprojResolveAssemblyReference.cache

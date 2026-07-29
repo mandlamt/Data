@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="UserAdminModel.Store" Alias="Self" Provider="System.Data.SqlClient" ProviderManifestToken="2008" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityContainer Name="UserAdminModelStoreContainer">
+    <EntitySet Name="UserLog" EntityType="UserAdminModel.Store.UserLog" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="UserLogin" EntityType="UserAdminModel.Store.UserLogin" store:Type="Tables" Schema="dbo" />
+    <AssociationSet Name="FK__UserLog__UserLog__398D8EEE" Association="UserAdminModel.Store.FK__UserLog__UserLog__398D8EEE">
+      <End Role="UserLogin" EntitySet="UserLogin" />
+      <End Role="UserLog" EntitySet="UserLog" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="UserLog">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="uniqueidentifier" Nullable="false" />
+    <Property Name="DateCreated" Type="datetime" />
+    <Property Name="DateUpdated" Type="datetime" />
+    <Property Name="DateDeleted" Type="datetime" />
+    <Property Name="UserLoginID" Type="uniqueidentifier" />
+  </EntityType>
+  <EntityType Name="UserLogin">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="uniqueidentifier" Nullable="false" />
+    <Property Name="Name" Type="varchar" MaxLength="50" />
+    <Property Name="Surname" Type="varchar" MaxLength="50" />
+    <Property Name="Username" Type="varchar" MaxLength="50" />
+    <Property Name="Password" Type="varchar" MaxLength="50" />
+    <Property Name="Status" Type="int" />
+    <Property Name="DateCreated" Type="datetime" />
+    <Property Name="DateUpdated" Type="datetime" />
+    <Property Name="DateDeleted" Type="datetime" />
+  </EntityType>
+  <Association Name="FK__UserLog__UserLog__398D8EEE">
+    <End Role="UserLogin" Type="UserAdminModel.Store.UserLogin" Multiplicity="0..1" />
+    <End Role="UserLog" Type="UserAdminModel.Store.UserLog" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UserLogin">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="UserLog">
+        <PropertyRef Name="UserLoginID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+</Schema>

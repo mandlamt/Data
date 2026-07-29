@@ -1,0 +1,4 @@
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.OraDataService\bin\Debug\UJ.OraDataService.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.OraDataService\bin\Debug\UJ.OraDataService.pdb
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.OraDataService\obj\Debug\UJ.OraDataService.dll
+C:\Users\tmsitshana\Documents\Visual Studio 2012\Projects\GenericSolution\UJ.OraDataService\obj\Debug\UJ.OraDataService.pdb

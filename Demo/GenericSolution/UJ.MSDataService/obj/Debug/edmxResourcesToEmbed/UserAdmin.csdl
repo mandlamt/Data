@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="UserAdminModel" Alias="Self" p1:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:p1="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityContainer Name="UserAdminEntities" p1:LazyLoadingEnabled="true">
+    <EntitySet Name="UserLogs" EntityType="UserAdminModel.UserLog" />
+    <EntitySet Name="UserLogins" EntityType="UserAdminModel.UserLogin" />
+    <AssociationSet Name="FK__UserLog__UserLog__398D8EEE" Association="UserAdminModel.FK__UserLog__UserLog__398D8EEE">
+      <End Role="UserLogin" EntitySet="UserLogins" />
+      <End Role="UserLog" EntitySet="UserLogs" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="UserLog">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Guid" Nullable="false" />
+    <Property Name="DateCreated" Type="DateTime" Precision="3" />
+    <Property Name="DateUpdated" Type="DateTime" Precision="3" />
+    <Property Name="DateDeleted" Type="DateTime" Precision="3" />
+    <Property Name="UserLoginID" Type="Guid" />
+    <NavigationProperty Name="UserLogin" Relationship="UserAdminModel.FK__UserLog__UserLog__398D8EEE" FromRole="UserLog" ToRole="UserLogin" />
+  </EntityType>
+  <EntityType Name="UserLogin">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Guid" Nullable="false" />
+    <Property Name="Name" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Surname" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Username" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Password" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Status" Type="Int32" />
+    <Property Name="DateCreated" Type="DateTime" Precision="3" />
+    <Property Name="DateUpdated" Type="DateTime" Precision="3" />
+    <Property Name="DateDeleted" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="UserLogs" Relationship="UserAdminModel.FK__UserLog__UserLog__398D8EEE" FromRole="UserLogin" ToRole="UserLog" />
+  </EntityType>
+  <Association Name="FK__UserLog__UserLog__398D8EEE">
+    <End Role="UserLogin" Type="UserAdminModel.UserLogin" Multiplicity="0..1" />
+    <End Role="UserLog" Type="UserAdminModel.UserLog" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UserLogin">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="UserLog">
+        <PropertyRef Name="UserLoginID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+</Schema>
